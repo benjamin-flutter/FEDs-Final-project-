@@ -1,0 +1,109 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #7f9ea1; /* Light sky blue */
+  margin: 0;
+  padding: 20px;
+  color: #0f172a;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: rgb(255, 255, 255);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h1 { margin-top: 0; color: #1102b2; }
+
+/* Search Form */
+#search-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#search-form input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #256cc4;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+#search-form button {
+  padding: 12px 24px;
+  background: #020fc7;
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#search-form button:hover { background: #020230; }
+
+/* Recent Searches */
+.recent-searches { margin-bottom: 20px; text-align: left; }
+.recent-searches p { font-size: 0.85rem; color: #64748b; margin-bottom: 8px; }
+.recent-buttons { display: flex; gap: 8px; flex-wrap: wrap; }
+.recent-btn {
+  padding: 6px 12px;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.recent-btn:hover { background: #e2e8f0; }
+
+/* Current Weather Card */
+.current-card {
+  background: #f8fafc;
+  padding: 30px;
+  border-radius: 16px;
+  margin-bottom: 25px;
+  border: 1px solid #e2e8f0;
+}
+
+.current-card h2 { margin-top: 0; margin-bottom: 10px; font-size: 1.8rem; }
+.weather-icon { font-size: 5rem; margin: 10px 0; }
+.temp-display { font-size: 3rem; font-weight: 800; margin-bottom: 15px; }
+
+.unit-btn {
+  padding: 8px 16px;
+  background: white;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.unit-btn:hover { background: #f1f5f9; }
+
+/* 5-Day Forecast Grid */
+h3 { text-align: left; margin-bottom: 15px; color: #334155; }
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.day-card {
+  background: #f8fafc;
+  padding: 15px 5px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.day-date { font-size: 0.75rem; color: #64748b; margin: 0 0 8px 0; font-weight: bold; }
+.day-high { font-weight: bold; margin: 0; font-size: 1.1rem; }
+.day-low { color: #64748b; margin: 4px 0 0 0; font-size: 0.9rem; }
+
+/* Status Messages */
+.loading { font-size: 1.2rem; font-weight: bold; color: #0284c7; }
+.error-msg { color: #dc2626; font-weight: bold; background: #fef2f2; padding: 15px; border-radius: 8px; }
